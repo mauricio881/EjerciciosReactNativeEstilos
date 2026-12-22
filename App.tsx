@@ -4,24 +4,24 @@ export default function App() {
   return (
     <View style={styles.contenedor}>
       <View style={styles.tarjeta}>
-        <Text style={styles.titulo}>Nombre de tu Institución Educativa</Text>
-        <Text style={styles.subtitulo}>Bienvenido a nuestra aplicación oficial</Text>
+        <Text style={styles.titulo}>Mi Agenda</Text>
+        <Text style={styles.subtitulo}>Mauricio Aucapiña</Text>
 
         <View style={styles.botones}>
           <Button
-            title="Oferta académica"
+            title="Clases"
             color="#1d3557"
-            onPress={() => Alert.alert('Oferta académica', 'Aquí encontrarás nuestras carreras y programas')}
+            onPress={() => Alert.alert('CLASES', 'Tienes clases a la una')}
           />
           <Button
-            title="Horarios"
+            title="Actividades"
             color="#457b9d"
-            onPress={() => Alert.alert('Horarios', 'Consulta aquí tus horarios de clase y atención')}
+            onPress={() => Alert.alert('Actividad', 'Ir a hacer paser a tu perro')}
           />
           <Button
-            title="Contacto"
+            title="Recordatorios"
             color="#1d3557"
-            onPress={() => Alert.alert('Contacto', 'Comunícate con nosotros al correo o teléfono institucional')}
+            onPress={() => Alert.alert('Recuerda', 'Recuerda Hacer el deber de Mate')}
           />
         </View>
       </View>
@@ -45,11 +45,11 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   titulo: {
-    fontSize: 22,
+    fontSize: 26,
     fontWeight: 'bold',
     color: '#1d3557',
     textAlign: 'center',
-    marginBottom: 6,
+    marginBottom: 4,
   },
   subtitulo: {
     fontSize: 16,
